@@ -20,6 +20,189 @@
  "schema": 1,
  "candidates": [
   {
+   "key": "arxiv:2611.25422",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2611.25422v1",
+   "title": "From Sequence Uncertainty to Phenotype Hypotheses: Uncertainty-Conditioned Inference over Biomedical Knowledge Graphs",
+   "abstract": "Genomic foundation models provide variant-level evidence, but connecting that evidence to phenotype hypotheses requires accounting for uncertainty throughout structured reasoning. We introduce an uncertainty-conditioned path-energy framework that converts sequence predictions and calibrated predictive uncertainty into explicit distributions over graph-supported phenotype hypotheses, without patient-level phenotype supervision. An interpretable learned energy scores admissible gene--disease--phenotype routes, query uncertainty controls the target temperature, and path probabilities are aggregat",
+   "date": "2026-11-19",
+   "authors": "Huixin Zhan",
+   "category": "cs.LG",
+   "version": null,
+   "matched_terms": [
+    "genomic foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.12.766258",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.12.766258",
+   "url": "https://doi.org/10.64898/2026.11.12.766258",
+   "title": "ModBERT: a DNA modification and genetic variant-aware DNA large language model",
+   "abstract": "The development of foundation models that learn a general grammar of DNA (DNA language models) has accelerated in recent years. The vast majority of DNA large language models (LLMs), such as DNABERT-2 and Nucleotide Transformer, are pretrained almost exclusively on reference genomes. They therefore cannot represent the two sources of variation most directly tied to regulatory differences between people: genetic variants and DNA methylation. Long-read sequencing (Nanopore and PacBio) now measures both from the same native DNA molecules, but no model is designed to use this joint readout. With t",
+   "date": "2026-11-13",
+   "authors": "Bolzan, D.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "ModBERT",
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.12.766027",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.12.766027",
+   "url": "https://doi.org/10.64898/2026.11.12.766027",
+   "title": "Chromatin accessibility predictions reveal lineage-structured effects of noncoding variants across hematopoiesis",
+   "abstract": "Background. Noncoding variants account for over 90% of genome-wide association study (GWAS) findings, but their mechanisms are often unclear. Sequence-to-function models provide one approach to variant interpretation by predicting the effects of genetic variation on molecular phenotypes. ChromBPNet predicts variant effects on chromatin accessibility, but how these predictions are organized across differentiation hierarchies and relate to orthogonal predictions remains unclear. Results. We trained ChromBPNet models for 17 hematopoietic cell types and scored 302,830 variants. Of 242,307 variants",
+   "date": "2026-11-13",
+   "authors": "Kazemi, M.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.11.765853",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.11.765853",
+   "url": "https://doi.org/10.64898/2026.11.11.765853",
+   "title": "MicroDUET: a dual-headed genomic foundation model for pathogen surveillance",
+   "abstract": "Pathogen genomic surveillance works from raw reads, assembled genomes and alignments, representations that are slow and costly to compare at scale. Compact embeddings from genomic language models offer an alternative, but surveillance requires resolving both evolutionary ancestry (phylogeny) and phenotypic capability (function) - which need not co-vary. Here we present MicroDUET, which adapts a 26.6-million-parameter ProkBERT backbone with two 3.5-million-parameter adapter heads: a phylogeny head trained contrastively on genome windows from the same microbes, and a function head trained to ide",
+   "date": "2026-11-13",
+   "authors": "Barber, M.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "genomic foundation model",
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "MicroDUET",
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.09.765485",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.09.765485",
+   "url": "https://doi.org/10.64898/2026.11.09.765485",
+   "title": "BryoCAD: Extending Plant DNA Foundation Models Beyond Flowering Plants",
+   "abstract": "Bryophytes exhibit diverse genome architectures and gene repertoires, yet their functional interpretation remains constrained by incomplete genomic annotations and limited experimental resources. Although DNA foundation models offer promising solutions, their applicability to evolutionarily divergent bryophytes remains largely unexplored. Here, we introduce BryoCAD, a DNA language model developed through continued pre-training of the angiosperm-specific PlantCAD2 model on 17 bryophyte genomes spanning hornworts, liverworts, and mosses. Across three representative bryophyte genomes and four gen",
+   "date": "2026-11-11",
+   "authors": "Yen, M.-R.",
+   "category": "evolutionary biology",
+   "version": "1",
+   "matched_terms": [
+    "dna foundation model",
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "BryoCAD",
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.09.765411",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.09.765411",
+   "url": "https://doi.org/10.64898/2026.11.09.765411",
+   "title": "Assessing the Capacity of Genomic Language Models to Generate Informative Embeddings of Viral Genome Fragments",
+   "abstract": "Genomic language models (gLMs) trained on large volumes of nucleotide sequences are becoming an alternative to classical methods in metagenomic analysis, particularly for studying genomic \"dark matter\". In this work, we investigate the ability of four gLMs (DNABERT-2, DNABERT-S, ViraLM, and Evo2-7B) to generate taxonomically informative vector representations of short viral genome fragments. We constructed a balanced reference dataset of viruses based on the ICTV Virus Metadata Resource and compared the representations generated by gLMs with conventional k-mer profiles and MinHash sketches usi",
+   "date": "2026-11-11",
+   "authors": "Kladchenko, A.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.09.765190",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.09.765190",
+   "url": "https://doi.org/10.64898/2026.11.09.765190",
+   "title": "Long-range regulatory sequence models reveal a phylogenetic boundary in vertebrate genome evolution",
+   "abstract": "Regulatory activity at a locus depends on local sequence and on long-range interactions with sequence further away, but how long each kind of information stays shared between genomes over evolution is unknown. Here we use sequence-to-function models as a comparative assay, training FunFormer, a long-context binary classifier that reads 20 kb, together with an architecture- and parameter-matched control that reads only the central 1 kb, in six vertebrates spanning 435 million years, and measuring what each retains when applied to another genome. Within species, the long-context model outperform",
+   "date": "2026-11-10",
+   "authors": "Le, B.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "regulatory sequence model",
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.07.765118",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.07.765118",
+   "url": "https://doi.org/10.64898/2026.11.07.765118",
+   "title": "CPDD: Adapting an autoregressive DNA language model for bidirectional phage genome modeling",
+   "abstract": "Autoregressive DNA language models generate sequences ef[fi]ciently from left to right, but many genome-analysis and sequence-editing problems are naturally conditioned on both [fl]anks. We introduce CreatiPhage, a 144.5M-parameter autoregressive DNA language model for bacteriophages, and its diffusion extension, CreatiPhage Diffusion DNA-LM (CPDD). CPDD is a 147.5M-parameter bidirectional discrete diffusion model initialized from the six-epoch CreatiPhage checkpoint. CPDD retains the pretrained Transformer, block attention residuals, and Engram conditional memory, while introducing non-causal",
+   "date": "2026-11-10",
+   "authors": "ding, h.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "CPDD",
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.05.763984",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.05.763984",
+   "url": "https://doi.org/10.64898/2026.11.05.763984",
+   "title": "Joint protein-DNA language modeling enables prediction and engineering of DNA recognition specificity",
+   "abstract": "Protein-DNA recognition specificity underlies transcriptional regulation, DNA replication, chromatin remodeling and genome editing. Protein-DNA recognition depends on both interacting sequences, yet language models that learn this cross-molecular dependence explicitly during pretraining remain limited. Here, we developed the Protein-DNA Language Models (PDLMs), interaction-aware language models that jointly represent protein and DNA sequences. PDLMs were built by continued pretraining from ESM2 with masked language modeling on paired protein-DNA sequences. A shared encoder places amino acids a",
+   "date": "2026-11-10",
+   "authors": "Xiong, Y.",
+   "category": "bioinformatics",
+   "version": "2",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "arxiv:2611.11976",
    "source": "arxiv",
    "doi": null,
@@ -40,6 +223,68 @@
    "schema": 1
   },
   {
+   "key": "10.64898/2026.11.06.764851",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.06.764851",
+   "url": "https://doi.org/10.64898/2026.11.06.764851",
+   "title": "Systematic promoter perturbation reveals limitations of AlphaGenome gene expression predictions",
+   "abstract": "Sequence-to-function (S2F) models promise to facilitate the interpretation of noncoding variants by predicting their effects on gene regulation directly from genomic sequence. However, whether these models recapitulate fundamental principles of transcriptional biology remains unclear. Here, we tested whether AlphaGenome recognizes the expected consequences of promoter disruption on predicted gene expression. We systematically perturbed annotated promoter elements in silico for 2,111 promoter-gene pairs using dinucleotide shuffling, GC-adjusted random base substitution, and N-masking. We then c",
+   "date": "2026-11-09",
+   "authors": "Sreenivasan, V. K. A.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [
+    "alphagenome"
+   ],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.06.764604",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.06.764604",
+   "url": "https://doi.org/10.64898/2026.11.06.764604",
+   "title": "Uncertainty-Aware Personalised Gene Expression Prediction Improves Cell-Type-Specific Association Testing",
+   "abstract": "Linking genetic variation to disease requires accurate prediction of its effects on gene expression in relevant cell types. Sequence-to-function models offer a way to predict these effects and, with training on personal genomes, have begun to capture inter-individual expression differences. However, effect sign accuracy remains limited, and predictive uncertainty is unquantified. Here we introduce ATTICUS, which combines personalised sequence representations with uncertainty-aware expression prediction. ATTICUS transfers regulatory information learned in bulk expression pretraining to cell-typ",
+   "date": "2026-11-09",
+   "authors": "Styll, P.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "ATTICUS",
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.10.29.762727",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.10.29.762727",
+   "url": "https://doi.org/10.64898/2026.10.29.762727",
+   "title": "MELD: Mutation Effect Learning through Differential embeddings",
+   "abstract": "We introduce MELD (Mutation Effect Learning through Differential Embeddings), a compact model for predicting the functional consequences of single nucleotide variants (SNVs) by training directly on the wild-type (WT) versus mutant differential. Interpreting SNVs is central to clinical genomics, yet experimental characterization cannot scale to millions of observed variants. Leading sequence-to-function models (Enformer, Borzoi, AlphaGenome) are trained on absolute genomic tracks and score variants post hoc through in-silico mutagenesis (ISM), so the WT-mutant difference never enters the traini",
+   "date": "2026-11-09",
+   "authors": "Alajji, A.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "MELD",
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "arxiv:2611.10386",
    "source": "arxiv",
    "doi": null,
@@ -56,6 +301,87 @@
    "matches_tracked_model": [],
    "guessed_name": null,
    "first_seen": "2026-11-16",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.04.764207",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.04.764207",
+   "url": "https://doi.org/10.64898/2026.11.04.764207",
+   "title": "Learning Strand-Equivariant Tokenizations of DNA with MirrorDNA",
+   "abstract": "DNA has two strands, and for most regulatory label prediction tasks a sequence and its reverse complement should get same answer. Yet DNA language models are tokenized, trained and tested on one strand at a time. We show that this makes them inconsistent. BPE and $k$-mer tokenizers split 92--100\\% of transcription-factor motifs differently on the two strands, and NT-v2, DNABERT-2 and HyenaDNA change 25-31\\% of their predictions when the test sequences are reverse-complemented. We introduce {\\model}, a compact DNA language model with a learned tokenizer that guarantees mirror-symmetric token bo",
+   "date": "2026-11-06",
+   "authors": "Datta, N.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.05.06.723362",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.05.06.723362",
+   "url": "https://doi.org/10.64898/2026.05.06.723362",
+   "title": "A fine-tuned genomic language model captures nucleotide-level information overlooked by missense variant impact predictors",
+   "abstract": "Established missense variant impact predictors primarily capture protein-level consequences, yet missense-annotated variants can also act through nucleotide sequence context. We developed GLM-Missense by systematically optimizing the fine-tuning of a genomic language model for missense variant impact prediction. GLM-Missense contributed the most complementary information to seven established predictors on held-out ClinVar variants and independent RAD51D saturation genome editing data. The complementary signal partly reflects splicing disruption, including disrupted exonic splicing regulatory e",
+   "date": "2026-11-06",
+   "authors": "Su, Y.",
+   "category": "bioinformatics",
+   "version": "3",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.03.763266",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.03.763266",
+   "url": "https://doi.org/10.64898/2026.11.03.763266",
+   "title": "Physiological mapping and prediction reveal stress-responsive translation initiation landscapes",
+   "abstract": "Translation initiation defines the protein output of the transcriptome, but its physiological dynamics in cells and tissues remain incompletely characterized. Here we develop TISCA2, an inhibitor-free method that captures eIF5B-associated initiating ribosomes to map translation initiation sites genome-wide. By directly identifying start sites rather than inferring translation from elongating-ribosome periodicity, TISCA2 improves the detection of short and overlapping translons. Translation of a subset of TISCA2-identified translons is supported by N-terminal proteomics and HLA-I immunopeptidom",
+   "date": "2026-11-05",
+   "authors": "Ichihara, K.",
+   "category": "molecular biology",
+   "version": "1",
+   "matched_terms": [
+    "sequence based deep learning model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.1101/2025.09.19.677475",
+   "source": "biorxiv",
+   "doi": "10.1101/2025.09.19.677475",
+   "url": "https://doi.org/10.1101/2025.09.19.677475",
+   "title": "Predicting dynamic expression patterns in budding yeast with a fungal DNA language model",
+   "abstract": "Predicting gene expression from DNA sequence remains challenging due to complex regulatory codes. We introduce a masked DNA language model pretrained on 165 fungal genomes related to budding yeast that learns conserved regulatory sequence motifs. Fine-tuning the LM on yeast RNA-seq data--including high-resolution transcriptional regulator induction time courses generated in this study--yielded Shorkie, a model that substantially improves gene expression prediction compared to baselines trained without self-supervision. Shorkie identified canonical transcription factor (TF) binding motifs and c",
+   "date": "2026-11-05",
+   "authors": "Chao, K.-H.",
+   "category": "genomics",
+   "version": "2",
+   "matched_terms": [
+    "sequence to expression",
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-23",
    "status": "new",
    "schema": 1
   },
@@ -1141,9 +1467,9 @@
    "schema": 1
   }
  ],
- "updated": "2026-11-16",
+ "updated": "2026-11-23",
  "counts": {
-  "new": 53,
+  "new": 69,
   "added": 2
  }
 }

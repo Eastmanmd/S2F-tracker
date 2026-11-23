@@ -761,6 +761,355 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-23",
+   "events": [
+    {
+     "type": "rank_move",
+     "text": "HyenaDNA climbs 3 places to #8 (score 74.2, +2.0).",
+     "models": [
+      "hyenadna"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "Nucleotide Transformer passes 1,000 citations.",
+     "models": [
+      "nucleotide-transformer"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "DNABERT-2 passes 500 citations.",
+     "models": [
+      "dnabert2"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "HyenaDNA passes 500 citations.",
+     "models": [
+      "hyenadna"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "Caduceus passes 250 citations.",
+     "models": [
+      "caduceus"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "DeepSEA passes 2,500 citations.",
+     "models": [
+      "deepsea"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cGenome Sequencing and Analysis for Assessing Genetic Disease Risk: AI-Driven Frontiers and Breakthrough Directions\u201d (Methods in molecular biology) \u2014 covers EpiBERT, Nucleotide Transformer, GPN-MSA.",
+     "models": [
+      "epibert",
+      "nucleotide-transformer",
+      "gpn-msa"
+     ],
+     "url": "https://doi.org/10.1007/978-1-0716-5695-2_7"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cFine-tuned DNA sequence language models for predicting gene expression in admixed population: A comparison with variant-based methods\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers SAGE-net, GET, Enformer, Borzoi, Decima, AlphaGenome.",
+     "models": [
+      "sage-net",
+      "get",
+      "enformer",
+      "borzoi",
+      "decima",
+      "alphagenome"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.17.767377"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cTransparent Implementation and Benchmarking of ACMG/AMP Variant Classification in fastVEP\u201d (medRxiv) \u2014 covers SpliceAI.",
+     "models": [
+      "spliceai"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.16.26368228"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cA conceptual framework for evaluating neural networks as instruments of scientific discovery\u201d (Discover Informatics) \u2014 covers Enformer, Evo 2.",
+     "models": [
+      "enformer",
+      "evo2"
+     ],
+     "url": "https://doi.org/10.1007/s44564-026-00038-7"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cPopulation-aware computational assessment of base-editing accessibility among pathogenic variants on human chromosome 21: an African-ancestry-focused pilot study\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers SpliceAI.",
+     "models": [
+      "spliceai"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.12.766091"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cPSEN1 loss-of-function variants do not cause early-onset Alzheimer\u2019s disease\u201d (medRxiv) \u2014 covers AlphaGenome, Pangolin.",
+     "models": [
+      "alphagenome",
+      "pangolin"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.13.26367865"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cAssessing the Capacity of Genomic Language Models to Generate Informative Embeddings of Viral Genome Fragments\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers DNABERT, DNABERT-2, HyenaDNA, Caduceus.",
+     "models": [
+      "dnabert",
+      "dnabert2",
+      "hyenadna",
+      "caduceus"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.09.765411"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBioXArena-Pro: a research-grade benchmark for autonomous biomedical machine learning agents\u201d (arXiv (Cornell University)) \u2014 covers Nucleotide Transformer.",
+     "models": [
+      "nucleotide-transformer"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2611.13994"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cA Transformers Analysis Pipeline (TrAP) to Evaluate LINE-1 RNA Sequence Content\u201d (International Journal of Molecular Sciences) \u2014 covers DeepBind, DeepSEA.",
+     "models": [
+      "deepbind",
+      "deepsea"
+     ],
+     "url": "https://doi.org/10.3390/ijms27219762"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cVitisGP: Multi-Task Benchmark for Genotype to Phenotype Grapevine Prediction\u201d (arXiv (Cornell University)) \u2014 covers Enformer, DNABERT.",
+     "models": [
+      "enformer",
+      "dnabert"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.40668"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cLarge Language Models Extend Known Research But Do Not Create New Research Directions\u201d (arXiv (Cornell University)) \u2014 covers Evo 2.",
+     "models": [
+      "evo2"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2610.17439"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cDo Genomic Language Models Learn siRNA Design Rules? A Zero-Shot Evaluation of Evo on E. coli Coding Sequences\u201d (Communications in computer and information science) \u2014 covers Evo 2.",
+     "models": [
+      "evo2"
+     ],
+     "url": "https://doi.org/10.1007/978-3-032-37444-8_53"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u2026and 64 further benchmarking papers."
+    },
+    {
+     "type": "citing",
+     "text": "1135 other citing papers newly indexed, none of them evaluations."
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome and DeepBind.",
+     "models": [
+      "alphagenome",
+      "deepbind"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome and SAGE-net.",
+     "models": [
+      "alphagenome",
+      "sage-net"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Basset and Caduceus.",
+     "models": [
+      "basset",
+      "caduceus"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Borzoi and SAGE-net.",
+     "models": [
+      "borzoi",
+      "sage-net"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Caduceus and Orca.",
+     "models": [
+      "caduceus",
+      "orca"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of ChromBPNet and Flashzoi.",
+     "models": [
+      "chrombpnet",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Decima and SAGE-net.",
+     "models": [
+      "decima",
+      "sage-net"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DeepBind and Flashzoi.",
+     "models": [
+      "deepbind",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DNABERT-2 and Flashzoi.",
+     "models": [
+      "dnabert2",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DNABERT-2 and Orca.",
+     "models": [
+      "dnabert2",
+      "orca"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DNABERT and Malinois.",
+     "models": [
+      "dnabert",
+      "malinois"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DNABERT and Orca.",
+     "models": [
+      "dnabert",
+      "orca"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DNABERT and Pangolin.",
+     "models": [
+      "dnabert",
+      "pangolin"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Enformer and Pangolin.",
+     "models": [
+      "enformer",
+      "pangolin"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Enformer and SAGE-net.",
+     "models": [
+      "enformer",
+      "sage-net"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of EpiBERT and GPN-MSA.",
+     "models": [
+      "epibert",
+      "gpn-msa"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of ExPecto and GPN-MSA.",
+     "models": [
+      "expecto",
+      "gpn-msa"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Flashzoi and HyenaDNA.",
+     "models": [
+      "flashzoi",
+      "hyenadna"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of GET and HyenaDNA.",
+     "models": [
+      "get",
+      "hyenadna"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of GET and SAGE-net.",
+     "models": [
+      "get",
+      "sage-net"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of HyenaDNA and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "hyenadna",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of HyenaDNA and Orca.",
+     "models": [
+      "hyenadna",
+      "orca"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Orca and SpliceAI.",
+     "models": [
+      "orca",
+      "spliceai"
+     ]
+    }
+   ]
   }
  ]
 }
