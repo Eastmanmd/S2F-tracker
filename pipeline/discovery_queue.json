@@ -20,6 +20,249 @@
  "schema": 1,
  "candidates": [
   {
+   "key": "10.64898/2026.10.10.757278",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.10.10.757278",
+   "url": "https://doi.org/10.64898/2026.10.10.757278",
+   "title": "Alignment-Aware Genomic Coordinate Encoding for Long-Range DNA Modeling",
+   "abstract": "Current genomic foundation models (GFMs) largely inherit the language-modeling paradigm over contiguous token sequences, treating DNA as ordinary text. The genome, however, is a coordinate-based system of sparse signals: variants, regulatory elements, and distal gene interactions occupy a vanishing fraction of chromosome-scale sequences and are defined by their positions in the reference coordinate system rather than by linear proximity. This mismatch limits pure sequence modeling on individualized, non-contiguous genomic tasks. We present USM-AA, a genomic foundation model built on two comple",
+   "date": "2026-11-25",
+   "authors": "Yang, X.",
+   "category": "genomics",
+   "version": "2",
+   "matched_terms": [
+    "genomic foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "USM-AA",
+   "first_seen": "2026-11-05",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.23.768687",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.23.768687",
+   "url": "https://doi.org/10.64898/2026.11.23.768687",
+   "title": "Sequence-to-function embeddings across individuals capture rare and common variant heritability",
+   "abstract": "Statistical genetics learns how DNA shapes gene expression from variation across individuals, whereas sequence-to-function models learn from variation along the genome. Because sequence-to-function models map sequence to molecular readouts through deep architectures, their intermediate representations could offer function-informed descriptions of genetic variation. Whether these representations capture differences between individuals, however, is unknown. Here we introduce Embedding-based Heritability (EMBHER), a variance-component framework that estimates the expression heritability captured ",
+   "date": "2026-11-24",
+   "authors": "Billeci, F.",
+   "category": "genetics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "Embedding-based",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.23.768553",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.23.768553",
+   "url": "https://doi.org/10.64898/2026.11.23.768553",
+   "title": "Unscored variants leave many comparisons of variant effect predictors undecided: evidence from ClinVar, published benchmarks and genomic language models",
+   "abstract": "Background. Variant effect predictors leave different variants unscored, so reported accuracies often rest on different variants, and which predictor is better can depend on variants never scored. Results. Manski's sharp bounds contain each predictor's accuracy and area under the receiver operating characteristic curve (AUROC) whatever its unscored variants would score. A comparison is decided when the two bounds are disjoint, which cannot happen when the two shares scored (of variants or, for AUROC, pathogenic-benign pairs) sum to one or less. For 49 dbNSFP predictors on 328,328 ClinVar subst",
+   "date": "2026-11-24",
+   "authors": "Asediya, V.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.13.762587",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.13.762587",
+   "url": "https://doi.org/10.64898/2026.11.13.762587",
+   "title": "FiberTron enables regulatory variant effect prediction and testing from multi-omic long reads of a single sample",
+   "abstract": "State-of-the-art sequence-to-function models are trained on large compendia of public data to predict regulatory activity across hundreds of cell types. However, they are not designed to interpret individual genomes, effects in under-sampled cell types, or provide a comprehensive view of how genetic variation influences complex diseases. Here we show that a single sample profiled with Fiber-seq and Nanopore direct RNA-seq contains enough information to train such a model from scratch. FiberTron, a 12M parameter convolutional-transformer model, takes 524 kb of reference sequence and predicts Cp",
+   "date": "2026-11-24",
+   "authors": "Eftychiou, M.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2611.31132",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2611.31132v1",
+   "title": "Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences",
+   "abstract": "Antimicrobial resistance in Escherichia coli is established in routine practice by culture-based susceptibility testing, which is slow relative to the clinical need for an early treatment decision. Resistance status also leaves a measurable trace in cell morphology, and whole-genome sequencing of clinical isolates is increasingly available, which raises the question of whether colony appearance can be predicted directly from an isolate's genome. We formulate this as a conditional image-generation problem. The assembled contigs of each isolate are encoded into a single 768-dimensional vector by",
+   "date": "2026-11-23",
+   "authors": "Son T. Huynh",
+   "category": "cs.AI",
+   "version": null,
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [
+    "get"
+   ],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.21.768324",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.21.768324",
+   "url": "https://doi.org/10.64898/2026.11.21.768324",
+   "title": "Genomic foundation models and complementary variant-scoring strategies in LGMD-associated genes: architecture, adaptation, and sequence context",
+   "abstract": "Genomic foundation models learn representations from DNA sequence, although their usefulness for variant classification depends on the architecture and downstream evaluation procedure. We compared six genomic foundation models using 6,960 ClinVar single-nucleotide variants from ten limb-girdle muscular dystrophy (LGMD)-associated genes, with 4,866 variants assigned to training and 2,094 to held-out testing. The analyses included frozen alternate-minus-reference embeddings at 101, 201 and 501 bp, supervised adaptation at 101 bp, and gene-held-out downstream classifier training. GPN-Star V100 an",
+   "date": "2026-11-23",
+   "authors": "Galgale, S.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "genomic foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.21.768291",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.21.768291",
+   "url": "https://doi.org/10.64898/2026.11.21.768291",
+   "title": "How predictable is an individual's DNA methylation?",
+   "abstract": "DNA methylation is largely shared among individuals of the same cell type, yet at specific genomic sites it differs substantially between individuals. Methods that predict methylation are usually evaluated by their accuracy over all sites. Because methylation at most sites is shared, this accuracy cannot show whether a method predicts an individual's methylation where individuals differ. We present individual-level methylation prediction at sites where individuals differ as a new challenge. Given the reference genome sequence, the methylation of other individuals of the same cell type, and mea",
+   "date": "2026-11-23",
+   "authors": "Zucker, R.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "individual-level",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2025.12.12.693901",
+   "source": "biorxiv",
+   "doi": "10.64898/2025.12.12.693901",
+   "url": "https://doi.org/10.64898/2025.12.12.693901",
+   "title": "Vir2vec: A Genome-Wide Viral Embedding",
+   "abstract": "Genomic language models (gLMs) enable the extraction of meaningful numerical representations from DNA sequences, yet existing approaches primarily focus on human genomes or limited viral datasets, and systematic evaluations of viral representations remain scarce. Here, we introduce Vir2vec, a family of decoder-only gLMs (from 17M to 422M parameters) continually pretrained on a curated viral corpus comprising 565,747 complete genomes and genomic segment records assigned to 295 different species. We also present the viral Genome Understanding Evaluation (vGUE), a seven-task evaluation suite asse",
+   "date": "2026-11-23",
+   "authors": "Rancati, S.",
+   "category": "bioinformatics",
+   "version": "5",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "Vir2vec",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2611.29400",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2611.29400v1",
+   "title": "HGDNA: Overlapping k-mer Tokenization for Efficient Autoregressive Genomic Language Models",
+   "abstract": "The domain of genomic language models (gLMs) has advanced rapidly, with models pretrained on diverse multi-species genomic corpora demonstrating their remarkable capabilities. While the effect of simple nucleotide-level tokenization on long-context modeling is well established, overlapping k-mer tokenization remains underexplored in causal pretraining, despite its rich neighborhood information. Here, we thoroughly revisit overlapping tokenization and introduce HGDNA, a hybrid linear-attention gLM with causal language modeling (CLM) pretraining and a shared token-prediction interface for downst",
+   "date": "2026-11-22",
+   "authors": "Xudong Wang",
+   "category": "cs.CL",
+   "version": null,
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "HGDNA",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2611.29395",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2611.29395v1",
+   "title": "BQDNA: Multi-Head Binary Spherical Quantization for Genomic Sequence Modeling",
+   "abstract": "Decoding biological information from long, repetitive DNA remains challenging. Genomic language models (gLMs) often follow the conventional language-model pretrain-and-adapt paradigm. However, the lack of inherent semantic segmentation and prior rules makes hand-crafted tokenizers like k-mer and BPE suboptimal. We introduce context-aware \\textbf{BQVAE} for scalar quantization of DNA and \\textbf{BQDNA}, an autoregressive gLM supporting multi-head codebooks. Comprehensive experiments reveal that: (1) unique training dynamics of vector quantization in DNA space, including the importance of alignm",
+   "date": "2026-11-22",
+   "authors": "Xudong Wang",
+   "category": "cs.LG",
+   "version": null,
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "BQDNA",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.16.767190",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.16.767190",
+   "url": "https://doi.org/10.64898/2026.11.16.767190",
+   "title": "GENECraft: A Function- and Prior-Constrained Discrete Dynamical System for Controllable Regulatory DNA Design",
+   "abstract": "Designing regulatory DNA requires reconciling two complementary modeling paradigms: genomic language models (gLMs) capture evolutionary syntax without guaranteeing targeted regulatory activity, whereas sequence-to-function predictors provide explicit functional supervision without enforcing native-like sequence plausibility. We introduce GENECraft, a training-free Function- and Prior-Constrained Discrete Dynamical System (FP-DDS) that couples a genomic language model (Carbon) and a functional oracle (AlphaGenome) during inference-time optimization to balance predicted regulatory activity and c",
+   "date": "2026-11-22",
+   "authors": "Wang, J.",
+   "category": "bioinformatics",
+   "version": "2",
+   "matched_terms": [
+    "genomic language model",
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "GENECraft",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2611.28529",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2611.28529v1",
+   "title": "General-purpose language models are neurosymbolic reasoners able to annotate proteins from sequence",
+   "abstract": "Determining the function of genes across the tree of life is one of the major challenges in biology. Generative AI approaches to this problem generally fall into two categories: language models trained on biological sequences that are able to predict structure and function from signals in those sequences; and generalist language models trained on text, that are able to reason about biological function symbolically. A default operating assumption is that protein language models do not perform well on symbolic tasks, and that generalist language models do not perform well on sequence tasks. Howe",
+   "date": "2026-11-21",
+   "authors": "Christopher J. Mungall",
+   "category": "q-bio.GN",
+   "version": null,
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "arxiv:2611.25422",
    "source": "arxiv",
    "doi": null,
@@ -36,6 +279,146 @@
    "matches_tracked_model": [],
    "guessed_name": null,
    "first_seen": "2026-11-23",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.17.767377",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.17.767377",
+   "url": "https://doi.org/10.64898/2026.11.17.767377",
+   "title": "Fine-tuned DNA sequence language models for predicting gene expression in admixed population: A comparison with variant-based methods",
+   "abstract": "Predicting gene expression from whole genome sequencing data is essential for elucidating regulatory mechanisms and interpreting functional consequences of non-coding variants to complex diseases. While traditional approaches rely on variant-based linear models, DNA sequence-based language models have gained increasing popularity for their ability to learn regulatory features directly from whole genome sequence data. Previous studies have evaluated models such as Enformer, but newer sequence-to-function models, including Borzoi and AlphaGenome, remain less well characterized for individual-lev",
+   "date": "2026-11-18",
+   "authors": "Liu, X.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.17.767007",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.17.767007",
+   "url": "https://doi.org/10.64898/2026.11.17.767007",
+   "title": "Regulatory grammar design of tissue-specific enhancers across species",
+   "abstract": "Enhancers encode tissue-specific gene expression through the combinatorial identity, number, and arrangement of transcription factor motifs, collectively known as regulatory grammar. However, existing deep-learning methods directly optimize nucleotide sequences, leaving enhancer regulatory grammar implicit. Here we introduce REgulatory Grammar Architecture via reinforcement Learning (REGAL), a framework that explicitly programs enhancer grammar under sequence-to-function oracles. REGAL generated tissue-specific enhancers across species using the same placement architecture with interchangeable",
+   "date": "2026-11-18",
+   "authors": "Yao, L.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "REgulatory",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.10.765552",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.10.765552",
+   "url": "https://doi.org/10.64898/2026.11.10.765552",
+   "title": "Computable Genomes: A Layered Computational Framework for Non-Coding DNA and Cellular Behavior",
+   "abstract": "Genome-wide association studies have catalogued tens of thousands of trait-associated loci, most of them in non-coding DNA, yet for most loci the path from nucleotide to phenotype remains correlational. We propose a layered computational decomposition of the genome as a complement to data-driven approaches: sequence as formal language, sequence as information-bearing signal, mobile elements as runtime, compilation to interaction networks through thermodynamic and rule-based models, and execution as cellular and multicellular dynamics. Each layer is defined by its inputs, outputs and formalisms",
+   "date": "2026-11-18",
+   "authors": "Sevilla, A. M.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "genomic foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.09.29.755372",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.09.29.755372",
+   "url": "https://doi.org/10.64898/2026.09.29.755372",
+   "title": "Hidden but Expanding Sampling Bias Distorts Prokaryotic Genome Collections",
+   "abstract": "Public genome collections underpin our understanding of bacterial diversity and the distribution of traits such as antibiotic resistance, and increasingly serve as training data for genomic foundation models. Their growing size promises an increasingly complete view of microbial genetic variation. However, these collections combine studies with different sampling priorities, often overrepresenting subgroups of closely related strains of particular interest. The resulting bias reduces effective information, and its consequences for diversity estimates and the value of further sequencing remain ",
+   "date": "2026-11-18",
+   "authors": "Go\u0308tsch, H.",
+   "category": "genomics",
+   "version": "2",
+   "matched_terms": [
+    "genomic foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.13.766567",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.13.766567",
+   "url": "https://doi.org/10.64898/2026.11.13.766567",
+   "title": "LAMP sheds light on how sequence to function models learn variant effects during post-training",
+   "abstract": "Genomic sequence-to-function (S2F) models show promise for interpreting noncoding genetic variation, yet they currently underestimate the effects of most causal variants. This leads to fine-mapping failures that are reflected in their underperformance relative to linear baselines at predicting gene expression across individuals from personal genome sequences. Improving personal genome predictions, which reflect this underestimation, is therefore critical. There is broad interest in post-training S2F models to improve these predictions, yet many groups have shown that doing so with personal gen",
+   "date": "2026-11-17",
+   "authors": "Drusinsky, S.",
+   "category": "genetics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.13.766380",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.13.766380",
+   "url": "https://doi.org/10.64898/2026.11.13.766380",
+   "title": "Somatic mutation probabilities learned from the DNA sequence",
+   "abstract": "Somatic mutations distribute heterogeneously over genomes, dependent on immediate sequence context, function, and non-genetic factors. Mutations present the foundation for somatic genome evolution towards age-related diseases. Here, we present EAGLE-MUT, a group of DNA language models trained on sparse single base substitution data from esophageal adenocarcinoma (EAC) and melanoma (MELA) samples. In both cancer types, predicted mutation probabilities vary across several orders of magnitude, depending on sequence context. For example, T>G hotspots in EAC localize to A/T-rich ~200 base pair DNA ",
+   "date": "2026-11-16",
+   "authors": "Aguilar-Herrador, M.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "EAGLE-MUT",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.12.766050",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.12.766050",
+   "url": "https://doi.org/10.64898/2026.11.12.766050",
+   "title": "An apicomplexan-specific foundation model improves prediction of regulatory genomic signals in Plasmodium falciparum",
+   "abstract": "Genomic foundation models learn transferable sequence representations through self-supervision, yet their practical value is contested. In data-rich mammalian genomes, task-specific models trained from scratch can match or exceed pretrained models on many regulatory prediction tasks. Whether self-supervised pretraining provides an advantage in small, data-sparse genomes has not been directly tested. We address this in the compact, 23Mbp, A/T-rich genome of the malaria parasite, Plasmodium falciparum. We trained a Genomic Pretrained Network (GPN) via masked-nucleotide reconstruction on 455 geno",
+   "date": "2026-11-16",
+   "authors": "Brown, A. S.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "genomic foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-11-30",
    "status": "new",
    "schema": 1
   },
@@ -1142,26 +1525,6 @@
    "schema": 1
   },
   {
-   "key": "10.64898/2026.10.10.757278",
-   "source": "biorxiv",
-   "doi": "10.64898/2026.10.10.757278",
-   "url": "https://doi.org/10.64898/2026.10.10.757278",
-   "title": "Alignment-Aware Genomic Coordinate Encoding for Long-Range DNA Modeling",
-   "abstract": "Existing genomic foundation models (GFMs) are adept at capturing local, sequential dependencies in DNA. However, their architectures often struggle to efficiently model gene regulation features, such as sparse motifs and distal regulatory elements that operate beyond linear proximity. Moreover, standard positional encodings fail to fully exploit the reference genome coordinate system. Therefore, we present USM-AA, an alignment-aware genomic foundation model that incorporates reference genome coordinates through a non-contiguous positional encoding, Alignment-Aware Rotary Position Embedding, an",
-   "date": "2026-10-12",
-   "authors": "Yang, X.",
-   "category": "genomics",
-   "version": "1",
-   "matched_terms": [
-    "genomic foundation model"
-   ],
-   "matches_tracked_model": [],
-   "guessed_name": "USM-AA",
-   "first_seen": "2026-11-05",
-   "status": "new",
-   "schema": 1
-  },
-  {
    "key": "arxiv:2610.15711",
    "source": "arxiv",
    "doi": null,
@@ -1467,9 +1830,9 @@
    "schema": 1
   }
  ],
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "counts": {
-  "new": 69,
+  "new": 87,
   "added": 2
  }
 }

@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "models_tracked": 42,
- "total_citations": 22543,
+ "total_citations": 22718,
  "open_weights": 25,
  "class_counts": {
   "core": 20,
@@ -11,7 +11,7 @@
   "mpra": 1,
   "related": 4
  },
- "actively_maintained": 13,
+ "actively_maintained": 14,
  "weights": {
   "attention": 0.35,
   "momentum": 0.25,
@@ -21,23 +21,23 @@
  },
  "momentum_basis": "citations dated in the trailing 365 days",
  "momentum_window_days": 365,
- "history_depth": 3,
+ "history_depth": 4,
  "use_totals": {
-  "application": 16406,
-  "review": 3951,
-  "benchmark": 1120,
-  "extension": 1066
+  "application": 16547,
+  "benchmark": 1126,
+  "extension": 1085,
+  "review": 3960
  },
  "domain_totals": {
-  "unclear": 2884,
-  "method": 5519,
+  "unclear": 2878,
+  "method": 5583,
   "biology": 2684,
-  "offtopic": 964
+  "offtopic": 965
  },
- "biology_share": 0.327,
- "unique_citing_works": 12051,
+ "biology_share": 0.325,
+ "unique_citing_works": 12110,
  "citing_index_per_model": 40,
- "citing_records_total": 22543,
+ "citing_records_total": 22718,
  "sources": [
   "OpenAlex",
   "GitHub",

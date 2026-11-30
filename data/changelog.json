@@ -1110,6 +1110,133 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-11-30",
+   "events": [
+    {
+     "type": "rank_move",
+     "text": "BPNet climbs 2 places to #8 (score 74.6, +1.0).",
+     "models": [
+      "bpnet"
+     ]
+    },
+    {
+     "type": "rank_move",
+     "text": "GPN-MSA falls 2 places to #13 (score 71.1, -2.2).",
+     "models": [
+      "gpn-msa"
+     ]
+    },
+    {
+     "type": "rank_move",
+     "text": "GPN-Star falls 3 places to #25 (score 54.6, -2.2).",
+     "models": [
+      "gpn-star"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "BPNet's repository is being actively developed again.",
+     "models": [
+      "bpnet"
+     ]
+    },
+    {
+     "type": "milestone",
+     "text": "Xpresso passes 250 citations.",
+     "models": [
+      "xpresso"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBlood-based neurodegenerative diseases assessment using a multi-scale parallel attention network and gene expression profiling\u201d (Frontiers in Computer Science) \u2014 covers DeepBind.",
+     "models": [
+      "deepbind"
+     ],
+     "url": "https://doi.org/10.3389/fcomp.2026.1985462"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cUnscored variants leave many comparisons of variant effect predictors undecided: evidence from ClinVar, published benchmarks and genomic language models\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers GPN-Star, AlphaGenome, SpliceAI, Pangolin, Nucleotide Transformer, GPN-MSA, Evo 2.",
+     "models": [
+      "gpn-star",
+      "alphagenome",
+      "spliceai",
+      "pangolin",
+      "nucleotide-transformer",
+      "gpn-msa",
+      "evo2"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.23.768553"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cLimits of local sequence context for TP53 mutation subtype prediction under locus-held-out evaluation\u201d (Scientific Reports) \u2014 covers DeepSEA.",
+     "models": [
+      "deepsea"
+     ],
+     "url": "https://doi.org/10.1038/s41598-026-78765-y"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBreCol: Benchmarking Classical and Deep-Learning Methods for Microbiome-Based Cancer Detection\u201d (arXiv) \u2014 covers HyenaDNA.",
+     "models": [
+      "hyenadna"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2609.27207"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cReliability, Faithfulness, and the Limits of Post-hoc Explanations of Opaque Scientific Models\u201d (arXiv) \u2014 covers ChromBPNet.",
+     "models": [
+      "chrombpnet"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2606.29346"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cEnformer Prediction Performance Evaluation Leveraging Deep Learning to Interpret Genetic Variation in Prostate Cancer\u201d (Tampere University Institutional Repository (Tampere University)) \u2014 covers Enformer.",
+     "models": [
+      "enformer"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cEvaluating additional genomic variants identified by a 52 gene panel used for identification of actionable mutations in non-squamous non-small cell lung cancers\u201d (UNB Scholar Research Repository) \u2014 covers SpliceAI.",
+     "models": [
+      "spliceai"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cDART-Eval: A Comprehensive DNA Language Model Evaluation Benchmark on Regulatory DNA\u201d (neural information processing systems) \u2014 covers HyenaDNA.",
+     "models": [
+      "hyenadna"
+     ],
+     "url": "https://doi.org/10.52202/079017-1981"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cEvaluating the reproducibility of segmentation and genome annotation (SAGA) algorithms\u201d (Summit (Simon Fraser University)) \u2014 covers Enformer.",
+     "models": [
+      "enformer"
+     ]
+    },
+    {
+     "type": "citing",
+     "text": "208 other citing papers newly indexed, none of them evaluations."
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of GPN-Star and Nucleotide Transformer.",
+     "models": [
+      "gpn-star",
+      "nucleotide-transformer"
+     ]
+    }
+   ]
   }
  ]
 }
