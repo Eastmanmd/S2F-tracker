@@ -1237,6 +1237,439 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "events": [
+    {
+     "type": "upkeep",
+     "text": "EpiBERT's repository has gone dormant \u2014 no commit in over a year.",
+     "models": [
+      "epibert"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cFrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development\u201d (arXiv) \u2014 covers AlphaGenome.",
+     "models": [
+      "alphagenome"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBenchmarking sequence-to-function models across regulatory genomics tasks and biological contexts\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers DeepSEA, Basset, Enformer, BPNet, Borzoi, ChromBPNet, AlphaGenome.",
+     "models": [
+      "deepsea",
+      "basset",
+      "enformer",
+      "bpnet",
+      "borzoi",
+      "chrombpnet",
+      "alphagenome"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.02.770709"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cFantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research\u201d (arXiv) \u2014 covers BPNet, Borzoi, Puffin, ChromBPNet, AlphaGenome, DNABERT, DNABERT-2, Nucleotide Transformer, HyenaDNA, Caduceus.",
+     "models": [
+      "bpnet",
+      "borzoi",
+      "puffin",
+      "chrombpnet",
+      "alphagenome",
+      "dnabert",
+      "dnabert2",
+      "nucleotide-transformer",
+      "hyenadna",
+      "caduceus"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2612.03329"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cAdaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation\u201d (arXiv) \u2014 covers DeepSEA, Enformer, Sei.",
+     "models": [
+      "deepsea",
+      "enformer",
+      "sei"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2612.01868"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cAI-Driven Protein Design and the Limits of Sequence-Based Biosecurity Screening\u201d (Advances in computational intelligence and robotics book series) \u2014 covers Evo 2.",
+     "models": [
+      "evo2"
+     ],
+     "url": "https://doi.org/10.4018/979-8-2600-1293-2.ch008"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cHaplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers SAGE-net, Enformer, Borzoi, AlphaGenome.",
+     "models": [
+      "sage-net",
+      "enformer",
+      "borzoi",
+      "alphagenome"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.27.769793"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cDecoding Drug Resistance in Egyptian HCV Genotype 4: A Comparative Evaluation of Sequence- and Structure-Based Protein Foundation Models\u201d (Babylonian Journal of Artificial Intelligence) \u2014 covers Evo 2.",
+     "models": [
+      "evo2"
+     ],
+     "url": "https://doi.org/10.58496/bjai/2026/017"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cAutomated benchmarking with structured variant effect data\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers Evo 2.",
+     "models": [
+      "evo2"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.27.769673"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBenchmarking sequence-to-function models and mapping enhancer\u2013gene interactions with E2GScore\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers AlphaGenome 2, Cerberus, Nucleotide Transformer v3 tracks, DeepSEA, Basenji, ExPecto, Enformer, Borzoi, Flashzoi, AlphaGenome.",
+     "models": [
+      "alphagenome2",
+      "cerberus",
+      "ntv3-tracks",
+      "deepsea",
+      "basenji",
+      "expecto",
+      "enformer",
+      "borzoi",
+      "flashzoi",
+      "alphagenome"
+     ],
+     "url": "https://doi.org/10.64898/2026.11.24.769033"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cLimits of local sequence context for TP53 mutation subtype prediction under locus-held-out evaluation\u201d (Scientific Reports) \u2014 covers Basset.",
+     "models": [
+      "basset"
+     ],
+     "url": "https://doi.org/10.1038/s41598-026-78765-y"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBiologia system\u00f3w jako integracyjne podej\u015bcie do analizy sieci biologicznych\u201d (Kosmos) \u2014 covers AlphaGenome, Nucleotide Transformer.",
+     "models": [
+      "alphagenome",
+      "nucleotide-transformer"
+     ],
+     "url": "https://doi.org/10.12775/kosmos.2026.026"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cPapel do gene STAG2 na coesinopatia s\u00edndrome de duplica\u00e7\u00e3o Xq25\u201d (Digital Library of Theses and Dissertations  (Universidade de S\u00e3o Paulo)) \u2014 covers SpliceAI.",
+     "models": [
+      "spliceai"
+     ],
+     "url": "https://doi.org/10.11606/d.41.2026.tde-13052026-150016"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u2026and 6 further benchmarking papers."
+    },
+    {
+     "type": "citing",
+     "text": "162 other citing papers newly indexed, none of them evaluations."
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and Basenji.",
+     "models": [
+      "alphagenome2",
+      "basenji"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and Borzoi.",
+     "models": [
+      "alphagenome2",
+      "borzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and Cerberus.",
+     "models": [
+      "alphagenome2",
+      "cerberus"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and DeepSEA.",
+     "models": [
+      "alphagenome2",
+      "deepsea"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and Enformer.",
+     "models": [
+      "alphagenome2",
+      "enformer"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and ExPecto.",
+     "models": [
+      "alphagenome2",
+      "expecto"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and Flashzoi.",
+     "models": [
+      "alphagenome2",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "alphagenome2",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome and AlphaGenome 2.",
+     "models": [
+      "alphagenome",
+      "alphagenome2"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome and Basset.",
+     "models": [
+      "alphagenome",
+      "basset"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome and Cerberus.",
+     "models": [
+      "alphagenome",
+      "cerberus"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome and Puffin.",
+     "models": [
+      "alphagenome",
+      "puffin"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome and SUCCEED.",
+     "models": [
+      "alphagenome",
+      "succeed"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Basenji and Cerberus.",
+     "models": [
+      "basenji",
+      "cerberus"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Basenji and Flashzoi.",
+     "models": [
+      "basenji",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Basenji and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "basenji",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Basset and Borzoi.",
+     "models": [
+      "basset",
+      "borzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Basset and SUCCEED.",
+     "models": [
+      "basset",
+      "succeed"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Borzoi and Cerberus.",
+     "models": [
+      "borzoi",
+      "cerberus"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Borzoi and Puffin.",
+     "models": [
+      "borzoi",
+      "puffin"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Borzoi and SUCCEED.",
+     "models": [
+      "borzoi",
+      "succeed"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of BPNet and SUCCEED.",
+     "models": [
+      "bpnet",
+      "succeed"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and DeepSEA.",
+     "models": [
+      "cerberus",
+      "deepsea"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and Enformer.",
+     "models": [
+      "cerberus",
+      "enformer"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and ExPecto.",
+     "models": [
+      "cerberus",
+      "expecto"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and Flashzoi.",
+     "models": [
+      "cerberus",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "cerberus",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of ChromBPNet and Puffin.",
+     "models": [
+      "chrombpnet",
+      "puffin"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of ChromBPNet and SUCCEED.",
+     "models": [
+      "chrombpnet",
+      "succeed"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DeepSEA and Flashzoi.",
+     "models": [
+      "deepsea",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DeepSEA and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "deepsea",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DeepSEA and SUCCEED.",
+     "models": [
+      "deepsea",
+      "succeed"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Enformer and SUCCEED.",
+     "models": [
+      "enformer",
+      "succeed"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of ExPecto and Flashzoi.",
+     "models": [
+      "expecto",
+      "flashzoi"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of ExPecto and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "expecto",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Flashzoi and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "flashzoi",
+      "ntv3-tracks"
+     ]
+    }
+   ]
   }
  ]
 }

@@ -20,6 +20,370 @@
  "schema": 1,
  "candidates": [
   {
+   "key": "arxiv:2612.07703",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2612.07703v1",
+   "title": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
+   "abstract": "Genomic language models (gLMs) capture conservation and sequence grammar and are proposed for crop breeding, but whether their scores reach molecular consequences or complex traits is largely untested in breeding-scale panels. We evaluated three plant gLMs (GPN, PlantCaduceus, AgroNT; PlantCAD2 and a grass-trained GPN in some tests) at three scales (sequence, molecular consequence and trait association) in rice (222 accessions, 5 traits), Arabidopsis (1001 Genomes, 6 traits) and maize (229-236 lines, 3 traits). Probes on frozen encoders read codon position (accuracy 85-97%). Scores separated s",
+   "date": "2026-12-04",
+   "authors": "Dasol Kim",
+   "category": "q-bio.GN",
+   "version": null,
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2612.07352",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2612.07352v1",
+   "title": "Embedding Metagenomes via Parameter-Efficient Fine-Tuning",
+   "abstract": "Predicting clinical conditions from metagenomes typically relies on heuristic pipelines that reconstruct species-level abundance tables from raw reads against DNA reference databases, discarding signal from organisms absent from those databases and from sub-species and gene-level structure. We propose what is, to our knowledge, the first end-to-end embedding of a whole metagenome, not pooled from per-read embeddings: each metagenome's reads define a masked language modeling task, and the weights of a parameter-efficient fine-tuning (PEFT) of a shared genomic language model serve as a compact, ",
+   "date": "2026-12-04",
+   "authors": "Theo Karaboghossian",
+   "category": "cs.LG",
+   "version": null,
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.16.767190",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.16.767190",
+   "url": "https://doi.org/10.64898/2026.11.16.767190",
+   "title": "GENECraft: A Function- and Prior-Constrained Discrete Dynamical System for Controllable Regulatory DNA Design",
+   "abstract": "Designing regulatory DNA requires reconciling two complementary modeling paradigms: genomic language models (gLMs) capture evolutionary syntax without guaranteeing targeted regulatory activity, whereas sequence-to-function predictors provide explicit functional supervision without enforcing native-like sequence plausibility. We introduce GENECraft, a training-free Function- and Prior-Constrained Discrete Dynamical System (FP-DDS) that couples a genomic language model (Carbon) and a functional oracle (AlphaGenome) during inference-time optimization to balance predicted regulatory activity and c",
+   "date": "2026-12-03",
+   "authors": "Wang, J.",
+   "category": "bioinformatics",
+   "version": "3",
+   "matched_terms": [
+    "genomic language model",
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "GENECraft",
+   "first_seen": "2026-11-30",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.02.770709",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.02.770709",
+   "url": "https://doi.org/10.64898/2026.12.02.770709",
+   "title": "Benchmarking sequence-to-function models across regulatory genomics tasks and biological contexts",
+   "abstract": "Sequence-to-function models predict regulatory activity directly from DNA sequence, yet their performance across tasks and biological contexts remains poorly characterized. Here, we benchmarked six models: ChromBPNet, ASAP, Enigma, Borzoi, Enformer and AlphaGenome, across chromatin accessibility, histone modification prediction, transcription factor (TF) motif recognition, regulatory grammar and variant effect prediction, including zero-shot evaluation in acute myeloid leukemia (AML) patient samples. Models showed distinct task-dependent strengths: larger-context models better captured distal ",
+   "date": "2026-12-02",
+   "authors": "Cao, X.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.01.770416",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.01.770416",
+   "url": "https://doi.org/10.64898/2026.12.01.770416",
+   "title": "Topological characterization of combinatorial fitness landscapes using merge trees",
+   "abstract": "The fitness landscape was introduced as an abstraction to understand fundamental aspects of evolution on a genetic level. At its core, a fitness landscape is a dimensionality reduction for a highly dimensional genotype or sequence space into three dimensions. The utility of such dimensionality reduction is that human intuition can be easily applied to the low-dimensional representations, facilitating the theory of genotype evolution in the context of the genotype-to-fitness mapping. Fitness landscapes are also used as a tool in protein design and engineering, which require the same solution of",
+   "date": "2026-12-02",
+   "authors": "Dubanevics, I.",
+   "category": "evolutionary biology",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [
+    "get"
+   ],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.30.769980",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.30.769980",
+   "url": "https://doi.org/10.64898/2026.11.30.769980",
+   "title": "CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages",
+   "abstract": "We present CreatiPhage 1.6, a 299.06M parameter autoregressive DNA language model for bacteriophages pretrained exclusively on 918,726 viral records spanning 39.90 billion bases. Built on the stabilized training recipe of CreatiPhage 1.5, CreatiPhage 1.6 expands the backbone to 16 layers and hidden width 1,024 over 43,562 training steps. On 7,500 held out phage genomes, CreatiPhage 1.6 lowers test perplexity to 2.7939, improving over CreatiPhage 1.5 at 2.9753, CreatiPhage 1 at 3.3550, megaDNA at 3.5491, and the 7B parameter Evo 1 model at 2.9628, and approaching Evo 2 7B at 2.7412 with 4% of i",
+   "date": "2026-12-02",
+   "authors": "Ding, H.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "CreatiPhage-1.6",
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.30.770276",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.30.770276",
+   "url": "https://doi.org/10.64898/2026.11.30.770276",
+   "title": "Read-level sequence representations retain sample information in sparse metagenomes",
+   "abstract": "Metagenomic analysis typically treats reference-based profiling as a necessary first step, although profiles become unreliable when reads are scarce and exclude reads without a reference match. We show that read-level features contain predictive information that profiling methods do not capture, particularly when data are sparse. Using Oxford Nanopore Technologies (ONT) metagenomes from five environments, we compared taxonomic profiles with read-level features for predicting environmental origin. Read-level features, Evo2 DNA language model embeddings and tetranucleotide frequencies (TNF), wer",
+   "date": "2026-12-01",
+   "authors": "Dai, Q.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.29.769972",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.29.769972",
+   "url": "https://doi.org/10.64898/2026.11.29.769972",
+   "title": "CreatiPhage-1.5: An improved DNA language model for bacteriophages",
+   "abstract": "We present CreatiPhage 1.5, a 140.27M parameter autoregressive DNA language model for bacteriophages pretrained on 787,316 viral records spanning 33.06 billion bases. Combining reduced and delayed feed forward weight decay, a narrower final feed forward layer and an auxiliary three base readout eliminated near zero optimizer momentum in the feed forward layers and lowered validation loss at matched training steps on the same corpus. On 7,500 held out genomes, CreatiPhage 1.5 reduced test perplexity to 2.9753, compared with 3.3550 for CreatiPhage 1 and 3.5491 for megaDNA. Frozen representations",
+   "date": "2026-12-01",
+   "authors": "Ding, H.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "CreatiPhage-1.5",
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.09.15.751765",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.09.15.751765",
+   "url": "https://doi.org/10.64898/2026.09.15.751765",
+   "title": "Discovery of microbial intergenic features with genomic language modeling and multimodal search",
+   "abstract": "Systematic characterization of microbial noncoding regions is limited by two distinct challenges: discovery of conserved sequence features without predefined motifs and functional interpretation of newly identified elements. We address these challenges by training a sparse autoencodern(SAE) on genomic language model (gLM2) representations to identify intergenic sequence features without prior annotation, and by jointly searching SAE features, protein sequences, and protein and RNA families to generate functional hypotheses from conserved genomic associations. Through targeted searches and auto",
+   "date": "2026-12-01",
+   "authors": "Zulaybar, N.",
+   "category": "microbiology",
+   "version": "2",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.03.04.709491",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.03.04.709491",
+   "url": "https://doi.org/10.64898/2026.03.04.709491",
+   "title": "What Do Biological Foundation Models Compute? Sparse Autoencoders from Feature Recovery to Mechanistic Interpretability",
+   "abstract": "Foundation models trained on protein and DNA sequences are increasingly used to interpret variants, design drugs, and predict gene regulation. Existing methods can reveal what biological information these models encode, leaving open how that information shapes their predictions. Sparse autoencoders decompose model activations into features, with only a small subset active for a given input. Some of these features align with recognizable biological concepts. We review studies of sparse dictionary learning published or posted from 2024 to 2026. They cover protein and genomic language models, pat",
+   "date": "2026-12-01",
+   "authors": "Makus, Y. V.",
+   "category": "bioinformatics",
+   "version": "2",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.29.770097",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.29.770097",
+   "url": "https://doi.org/10.64898/2026.11.29.770097",
+   "title": "Paired protein and regulatory DNA sequences predict TF perturbation responses shared across cellular contexts",
+   "abstract": "Predicting transcriptional responses to transcription factor (TF) perturbation from protein and regulatory DNA sequences is a challenge for sequence-to-function modeling. It remains unclear whether pairing the protein sequence of a perturbed TF with the regulatory DNA of each responding gene can predict responses when both the TF and the gene are held out from training. These responses also depend on cellular context, which is not fully specified by protein and DNA sequences alone. Here, we developed TF-RISE, a sequence-to-function framework that predicts the mean TF perturbation response acro",
+   "date": "2026-11-30",
+   "authors": "Mizukoshi, C.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.27.769793",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.27.769793",
+   "url": "https://doi.org/10.64898/2026.11.27.769793",
+   "title": "Haplotype-resolved expression provides a cis-specific benchmark for sequence-to-function models",
+   "abstract": "Current evaluations of sequence-to-function (S2F) models such as Enformer, Borzoi and AlphaGenome conflate cis-regulatory effects with trans-acting and environmental variation, underestimating their ability to predict personalized regulatory effects. We introduce a haplotype-contrast evaluation framework to isolate cis-regulatory effects, revealing substantially better performance of existing S2F models without fine-tuning across GTEx and MAGE data. We conclude that haplotype-resolved expression provides a more direct benchmark for regulatory variant effect prediction.",
+   "date": "2026-11-30",
+   "authors": "Xu, Z.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.26.768717",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.26.768717",
+   "url": "https://doi.org/10.64898/2026.11.26.768717",
+   "title": "ML-guided Directed Evolution for Multi-objective Biosensor Design",
+   "abstract": "Engineering fluorescent protein biosensors to optimally report on physiological dynamics requires balancing multiple competing objectives such as sensitivity and kinetics. Machine learning methods, in combination with multi-objective optimization, offer a way to accelerate this process while navigating tradeoffs, but have not yet been applied to fluorescent biosensor engineering. In this work, we screened a library of randomly-mutated GCaMP variants in cultured neurons and used the resulting dataset to benchmark sequence-to-function models. The best model architecture was then used to guide it",
+   "date": "2026-11-30",
+   "authors": "Palutla, A.",
+   "category": "biochemistry",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.03.15.711881",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.03.15.711881",
+   "url": "https://doi.org/10.64898/2026.03.15.711881",
+   "title": "Modeling cis-regulatory variation in human brain enhancers across a large Parkinson's Disease cohort",
+   "abstract": "Genome-wide association studies (GWAS) have linked more than hundred non-coding genomic loci to Parkinson's disease (PD) risk. Deciphering their functional impact on gene regulation requires cell type-aware modeling approaches to assess the effects of sequence variation on enhancer function and target gene expression. To address this challenge, we generated a comprehensive matched dataset from 190 human donors (115 controls and 75 PD), comprising long-read whole-genome sequencing alongside single nucleus multiome atlases (snATAC-seq and snRNA-seq for 3.1 and 1.1 million nuclei respectively) of",
+   "date": "2026-11-30",
+   "authors": "Sigalova, O. M.",
+   "category": "genomics",
+   "version": "3",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.26.769492",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.26.769492",
+   "url": "https://doi.org/10.64898/2026.11.26.769492",
+   "title": "Unifying Gene Regulatory Network Inference and Sequence-to-Expression Modeling via Bilinear Sparse Regression for De Novo TF-DNA Interaction Discovery",
+   "abstract": "Inferring transcription factor (TF)-DNA interactions from transcriptomic data is key to deciphering the genomic regulatory code. Existing computational approaches generally focus either on identifying trans-regulatory dynamics via gene regulatory network (GRN) inference or cis-regulatory sequence logic via sequence-to-expression (S2E) modeling. This requires fitting separate models across individual genes or conditions, which obscures shared regulatory structures and fails to explicitly capture cis-trans interactions.Here, we introduce BRIDGE (Bilinear Regulatory Inference from DNA and Gene Ex",
+   "date": "2026-11-28",
+   "authors": "Alonso Esteve, J.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to expression"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "BRIDGE",
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.26.769524",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.26.769524",
+   "url": "https://doi.org/10.64898/2026.11.26.769524",
+   "title": "FunDLM: A Foundation DNA Language Model for Fungi",
+   "abstract": "Background: Fungi are important pathogens and biotechnology resources, but lack a broadly applicable fungal DNA language model. Models trained on diverse fungal genomes can support functional interpretation of genomic variants and a broad range of genomic tasks. Results: We introduce FunDLM, a family of four DNA language models pre-trained on 426 fungal reference assemblies spanning 217 genera and 14.3 Gb of sequence. Without task-specific training, FunDLM-Medium-1024bp distinguished phenotype-associated missense variants of Saccharomyces cerevisiae from synonymous controls with an area under ",
+   "date": "2026-11-27",
+   "authors": "Gyawali, N.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "FunDLM",
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.25.769310",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.25.769310",
+   "url": "https://doi.org/10.64898/2026.11.25.769310",
+   "title": "HapAdapter: A Transfer Learning Protocol for DNA Foundation Models Adapted to Diploid Personal Epigenomes",
+   "abstract": "The rapid rise of large language models (LLMs) has spurred the development of genomic language models (gLMs) that capitalize on the key features of natural language present in biological sequences. Moreover, DNA foundation models, a sub-class of gLMs, have demonstrated impressive accuracy in predicting a wide range of functional tracks from DNA sequence input. However, current DNA foundation models are exclusively trained on haploid reference genome sequences -- despite personal and graph genomes becoming the new standard for genomic analyses. This is principally because the cost to train gLMs",
+   "date": "2026-11-27",
+   "authors": "Rozowsky, J.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "genomic language model",
+    "dna foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "HapAdapter",
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.24.769033",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.24.769033",
+   "url": "https://doi.org/10.64898/2026.11.24.769033",
+   "title": "Benchmarking sequence-to-function models and mapping enhancer-gene interactions with E2GScore",
+   "abstract": "Sequence-to-function models predict gene expression and chromatin features directly from DNA sequence and are increasingly used to infer enhancer-gene regulatory interactions. However, differences in attribution procedures and benchmarking datasets complicate comparisons between models, while the biological information captured by their enhancer-gene scores remains poorly understood. Here we introduce E2GScore, a unified framework for extracting and benchmarking enhancer-gene predictions from sequence-to-function models. By systematically varying scoring protocols, we identify gene-readout nor",
+   "date": "2026-11-26",
+   "authors": "The-Tjoean, C.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "E2GScore",
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "10.64898/2026.10.10.757278",
    "source": "biorxiv",
    "doi": "10.64898/2026.10.10.757278",
@@ -217,27 +581,6 @@
    ],
    "matches_tracked_model": [],
    "guessed_name": "BQDNA",
-   "first_seen": "2026-11-30",
-   "status": "new",
-   "schema": 1
-  },
-  {
-   "key": "10.64898/2026.11.16.767190",
-   "source": "biorxiv",
-   "doi": "10.64898/2026.11.16.767190",
-   "url": "https://doi.org/10.64898/2026.11.16.767190",
-   "title": "GENECraft: A Function- and Prior-Constrained Discrete Dynamical System for Controllable Regulatory DNA Design",
-   "abstract": "Designing regulatory DNA requires reconciling two complementary modeling paradigms: genomic language models (gLMs) capture evolutionary syntax without guaranteeing targeted regulatory activity, whereas sequence-to-function predictors provide explicit functional supervision without enforcing native-like sequence plausibility. We introduce GENECraft, a training-free Function- and Prior-Constrained Discrete Dynamical System (FP-DDS) that couples a genomic language model (Carbon) and a functional oracle (AlphaGenome) during inference-time optimization to balance predicted regulatory activity and c",
-   "date": "2026-11-22",
-   "authors": "Wang, J.",
-   "category": "bioinformatics",
-   "version": "2",
-   "matched_terms": [
-    "genomic language model",
-    "sequence to function"
-   ],
-   "matches_tracked_model": [],
-   "guessed_name": "GENECraft",
    "first_seen": "2026-11-30",
    "status": "new",
    "schema": 1
@@ -1830,9 +2173,9 @@
    "schema": 1
   }
  ],
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "counts": {
-  "new": 87,
+  "new": 104,
   "added": 2
  }
 }
