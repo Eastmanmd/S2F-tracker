@@ -1670,6 +1670,320 @@
      ]
     }
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "events": [
+    {
+     "type": "rank_move",
+     "text": "AlphaGenome 2 climbs 11 places to #23 (score 56.3, +8.7).",
+     "models": [
+      "alphagenome2"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "Basenji's repository is being actively developed again.",
+     "models": [
+      "basenji"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "Basenji2's repository is being actively developed again.",
+     "models": [
+      "basenji2"
+     ]
+    },
+    {
+     "type": "upkeep",
+     "text": "Akita's repository is being actively developed again.",
+     "models": [
+      "akita"
+     ]
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cHuman genetic data evaluate, interpret and improve disease-relevant missense variant prediction\u201d (medRxiv) \u2014 covers GPN-MSA.",
+     "models": [
+      "gpn-msa"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.09.26370062"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBenchmarking DNA sequence models on molecular features underlying enhancer\u2013promoter communication\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers AlphaGenome 2, Cerberus, Nucleotide Transformer v3 tracks, Enformer, BPNet, Borzoi, scooby, Decima, AlphaGenome, SpliceAI.",
+     "models": [
+      "alphagenome2",
+      "cerberus",
+      "ntv3-tracks",
+      "enformer",
+      "bpnet",
+      "borzoi",
+      "scooby",
+      "decima",
+      "alphagenome",
+      "spliceai"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.06.771727"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBeyond Binding: Defining and Benchmarking Site-Level Perturbation Response in miRNA Target-Site Predictors\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers DeepSEA.",
+     "models": [
+      "deepsea"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.09.772473"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBenchmark Shortcuts, Literature Bias, and Clinical Confounding in Virtual-Cell Foundation Models\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers AlphaGenome.",
+     "models": [
+      "alphagenome"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.06.771718"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cScaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria\u201d (arXiv) \u2014 covers Enformer, DNABERT, Nucleotide Transformer.",
+     "models": [
+      "enformer",
+      "dnabert",
+      "nucleotide-transformer"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2612.13125"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cHow much does cell state matter for regulatory genome segmentation? A leak-free benchmark with transcriptome-weighted label baselines\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers Enformer, Borzoi, AlphaGenome, Nucleotide Transformer.",
+     "models": [
+      "enformer",
+      "borzoi",
+      "alphagenome",
+      "nucleotide-transformer"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.04.771453"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cBeyond the Laboratory Report: Multidisciplinary Reassessment of Genetic Variant Classification\u201d (medRxiv) \u2014 covers SpliceAI.",
+     "models": [
+      "spliceai"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.08.26369308"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cRSI4S-Bench: Benchmarking Recursive Self-Improvement for Science\u201d (arXiv) \u2014 covers Enformer.",
+     "models": [
+      "enformer"
+     ],
+     "url": "https://doi.org/10.48550/arxiv.2612.10785"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cGFMBench-API: A Standardized Interface for Benchmarking Genomic Foundation Models\u201d (Bioinformatics) \u2014 covers AlphaGenome, Malinois, HyenaDNA.",
+     "models": [
+      "alphagenome",
+      "malinois",
+      "hyenadna"
+     ],
+     "url": "https://doi.org/10.1093/bioinformatics/btag919"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cMultiplexed Functional Assessment of CARD11 Variants Reveals Context-Dependent Effects and Informs Clinical Interpretation\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers SpliceAI.",
+     "models": [
+      "spliceai"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.05.771647"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cAlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation\u201d (bioRxiv (Cold Spring Harbor Laboratory)) \u2014 covers AlphaGenome 2, AlphaGenome.",
+     "models": [
+      "alphagenome2",
+      "alphagenome"
+     ],
+     "url": "https://doi.org/10.64898/2026.12.03.771044"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u201cLarge Language Model Benchmarks in Medical Tasks\u201d (Medicine Advances) \u2014 covers Basset.",
+     "models": [
+      "basset"
+     ],
+     "url": "https://doi.org/10.1002/med4.70085"
+    },
+    {
+     "type": "benchmark_paper",
+     "text": "\u2026and 6 further benchmarking papers."
+    },
+    {
+     "type": "citing",
+     "text": "249 other citing papers newly indexed, none of them evaluations."
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and BPNet.",
+     "models": [
+      "alphagenome2",
+      "bpnet"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and Decima.",
+     "models": [
+      "alphagenome2",
+      "decima"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and scooby.",
+     "models": [
+      "alphagenome2",
+      "scooby"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of AlphaGenome 2 and SpliceAI.",
+     "models": [
+      "alphagenome2",
+      "spliceai"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of BPNet and Cerberus.",
+     "models": [
+      "bpnet",
+      "cerberus"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of BPNet and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "bpnet",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of BPNet and scooby.",
+     "models": [
+      "bpnet",
+      "scooby"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Caduceus and Malinois.",
+     "models": [
+      "caduceus",
+      "malinois"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and Decima.",
+     "models": [
+      "cerberus",
+      "decima"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and scooby.",
+     "models": [
+      "cerberus",
+      "scooby"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Cerberus and SpliceAI.",
+     "models": [
+      "cerberus",
+      "spliceai"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Decima and Nucleotide Transformer v3 tracks.",
+     "models": [
+      "decima",
+      "ntv3-tracks"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Decima and SpliceAI.",
+     "models": [
+      "decima",
+      "spliceai"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of DNABERT-2 and Malinois.",
+     "models": [
+      "dnabert2",
+      "malinois"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of GET and GPN-MSA.",
+     "models": [
+      "get",
+      "gpn-msa"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of GET and SpliceAI.",
+     "models": [
+      "get",
+      "spliceai"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of GPN-MSA and Malinois.",
+     "models": [
+      "gpn-msa",
+      "malinois"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of HyenaDNA and Pangolin.",
+     "models": [
+      "hyenadna",
+      "pangolin"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of Nucleotide Transformer v3 tracks and scooby.",
+     "models": [
+      "ntv3-tracks",
+      "scooby"
+     ]
+    },
+    {
+     "type": "first_comparison",
+     "text": "First joint evaluation of scooby and SpliceAI.",
+     "models": [
+      "scooby",
+      "spliceai"
+     ]
+    }
+   ]
   }
  ]
 }

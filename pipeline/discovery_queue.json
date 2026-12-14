@@ -20,6 +20,327 @@
  "schema": 1,
  "candidates": [
   {
+   "key": "10.64898/2026.12.10.773162",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.10.773162",
+   "url": "https://doi.org/10.64898/2026.12.10.773162",
+   "title": "Multimodal dissection of the \u03b3-globin promoters identifies mechanisms of fetal hemoglobin reactivation",
+   "abstract": "Natural variants associated with hereditary persistence of fetal hemoglobin (HPFH) in the HBG1 and HBG2 promoters have identified regulatory sequences that reactivate {gamma}-globin. Therefore, comprehensively interrogating the effects of individual variants across these promoter sequences could define the regulatory logic that governs {gamma}-globin reactivation. To resolve the effects of individual substitutions, we combined dense adenine and dual base-editing mutagenesis in a human erythroid reporter line with two variant-level analyses. We have developed CRISPR-Millipede and CRISPR-Centipe",
+   "date": "2026-12-14",
+   "authors": "Becerra, B.",
+   "category": "genetics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.11.30.769980",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.11.30.769980",
+   "url": "https://doi.org/10.64898/2026.11.30.769980",
+   "title": "CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages",
+   "abstract": "We present CreatiPhage-1.6, a 299.06M-parameter autoregressive DNA language model for bacteriophages pretrained exclusively on 918,726 viral records spanning 39.90 billion bases. Building on the stabilized training recipe of CreatiPhage-1.5, CreatiPhage-1.6 scales the backbone to 16 layers and hidden width 1,024 over 43,562 steps while keeping the layer-wise near-zero feed-forward momentum fraction at most 2.12e-7. On 7,500 held-out phage genomes, CreatiPhage-1.6 lowers test perplexity to 2.7939, outperforming CreatiPhage-1.5 (2.9753), CreatiPhage-1 (3.3550), megaDNA (3.5491), and Evo 1 7B (2.",
+   "date": "2026-12-13",
+   "authors": "Ding, H.",
+   "category": "bioinformatics",
+   "version": "2",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "CreatiPhage-1.6",
+   "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.10.772833",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.10.772833",
+   "url": "https://doi.org/10.64898/2026.12.10.772833",
+   "title": "How far do DNA barcode embeddings go as phylogenetic distances? Taxonomy-guided tree building from millions of insect COI barcodes",
+   "abstract": "Phylogenetic diversity metrics need reference trees with meaningful branch lengths, but DNA barcode libraries now hold millions of sequences, far beyond what conventional phylogenetic inference can handle. We asked whether embeddings from DNA language models can stand in for phylogenetic distances at this scale. We embedded 6.98 million cytochrome *c* oxidase subunit I (COI) barcodes of insects from the Barcode of Life Data System with Omni-DNA in about 20 minutes on GPU hardware, without computing a global distance matrix. From Omni-DNA embeddings of Lepidoptera, we then built two trees: one ",
+   "date": "2026-12-11",
+   "authors": "Awasthi, K.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.10.772706",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.10.772706",
+   "url": "https://doi.org/10.64898/2026.12.10.772706",
+   "title": "Structure-based prediction of kinase signalling across evolution",
+   "abstract": "Cellular signalling networks enable eukaryotic cells to process information and coordinate decisions. Central to these networks are protein kinases, enzymes that phosphorylate specific substrates to modulate their activity, localisation and interactions in response to stimuli. Mapping kinase-substrate interactions (KSIs) remains challenging because experimental characterisation is laborious. This has left most phosphosites without a known kinase. Existing predictors rely largely on experimentally derived position-specific scoring matrices, which assume positional independence within short moti",
+   "date": "2026-12-11",
+   "authors": "Basu, S.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "sequence based deep learning model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.08.772396",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.08.772396",
+   "url": "https://doi.org/10.64898/2026.12.08.772396",
+   "title": "AgenticCRE: Agentic framework for cis-regulatory element design",
+   "abstract": "Designing cell-type-specific cis-regulatory elements draws on three complementary sources of knowledge that are rarely combined: decades of experimental biology, sequence-to-function AI models, and computational biology. We introduce AgenticCRE, a conversational multi-agent system that unites them in one reviewable design loop. It coordinates a Biologist agent that contributes biological priors, an AI/ML Scientist agent that selects an oracle and optimizes an objective, and a Computational Biologist agent that checks motif content and naturalness, with a human-in-the-loop for reviewing and app",
+   "date": "2026-12-11",
+   "authors": "Kim, Y. J.",
+   "category": "synthetic biology",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "AgenticCRE",
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.09.772491",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.09.772491",
+   "url": "https://doi.org/10.64898/2026.12.09.772491",
+   "title": "Mammalian gene regulatory information transfers to plants through deep learning",
+   "abstract": "Whether gene regulatory information can transfer across the deep evolutionary divide between mammals and plants remains untested. Here, we evaluated a sequence-based deep learning model pre-trained on human and mouse functional genomic data for transfer to plants, where comparable datasets remain limited. Across 176 Arabidopsis thaliana regulatory datasets, best-matching mammalian zero-shot predictions yielded a median Pearson's r of 0.196 versus 0.053 after genomic-window shuffling, with strongest correspondence for active histone marks. Fine-tuning increased median Pearson's r to 0.75, outpe",
+   "date": "2026-12-10",
+   "authors": "Johnson, N. A.",
+   "category": "genetics",
+   "version": "1",
+   "matched_terms": [
+    "sequence based deep learning model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.07.771825",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.07.771825",
+   "url": "https://doi.org/10.64898/2026.12.07.771825",
+   "title": "Composition Without Grammar: Next-Token Models Miss Regulatory Structure in Bacterial DNA",
+   "abstract": "Natural selection jointly shapes bacterial genes and their cis-regulatory contexts. Context-aware regulatory-sequence design therefore requires more than generating species-typical DNA: upstream regions must encode valid positional grammar and, where relevant, be compatible with the target coding sequence. Because genomic language models are trained on complete genomes, one might expect them to capture these dependencies. We assess whether these models capture local, position-dependent promoter grammar and statistical associations between coding sequence (CDS) and its upstream region. In a com",
+   "date": "2026-12-10",
+   "authors": "Amil, M. A. S.",
+   "category": "synthetic biology",
+   "version": "1",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.10.29.762743",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.10.29.762743",
+   "url": "https://doi.org/10.64898/2026.10.29.762743",
+   "title": "A comprehensive map of the sequence basis of transcription initiation in humans",
+   "abstract": "Bidirectional transcription initiation is a key marker of active enhancers and promoters in mammals. Here we present ENCODE PRO-cap GRAMMAR, an atlas of 224 interpretable deep learning models trained on PRO-cap experiments spanning all major human organs and cancer types. Our models accurately predict initiation profiles from local DNA sequence, reveal ubiquitous core promoter and lineage-specific transcription factor lexicons, and establish practical best practices for interpreting short-motif regulatory sequence models.",
+   "date": "2026-12-10",
+   "authors": "He, A. Y.",
+   "category": "bioinformatics",
+   "version": "2",
+   "matched_terms": [
+    "regulatory sequence model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "ENCODE",
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2612.15732",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2612.15732v1",
+   "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
+   "abstract": "Task adaptation often improves genomic language models (gLMs), but aggregate benchmark gains do not reveal which biological predictive capabilities improve. We evaluate DNABERT-2 and NT-100M through a progressively stricter hierarchy: sequence classification, quantitative enhancer activity, experimentally measured sequence perturbations, and regulatory effects shared across cellular contexts versus those that differ between them. We compare adaptation with sequence-only models and strong frozen controls incorporating reverse-complement averaging, multilayer representations, nonlinear readouts,",
+   "date": "2026-12-09",
+   "authors": "Nirjhor Datta",
+   "category": "q-bio.GN",
+   "version": null,
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.07.771955",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.07.771955",
+   "url": "https://doi.org/10.64898/2026.12.07.771955",
+   "title": "Genome-based prioritization of probiotic candidates with L2b-Probiotics",
+   "abstract": "Identifying candidate probiotic strains from microbial genomes remains challenging: existing computational tools typically model genome sequences without learning which genes drive probiotic function, and their accuracy degrades on the fragmented, incomplete assemblies that are typical of metagenomic data. Here we present L2b-Probiotics (Language-2bRAD-M), a dual-branch deep-learning framework for probiotic genome identification that fuses a pretrained genomic language model with a complementary, interpretable gene-level branch. Genomes are first reduced with 2bRAD-M sketching to a compact, bi",
+   "date": "2026-12-09",
+   "authors": "SUN, C.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "L2b-Probiotics",
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.07.771871",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.07.771871",
+   "url": "https://doi.org/10.64898/2026.12.07.771871",
+   "title": "Scalable time-resolved single-cell multiomics simultaneously profiles chromatin state, newly synthesized and steady-state transcriptomes",
+   "abstract": "Current single-cell transcriptomic and multiomic atlases measure only steady-state RNA abundance, conflating RNA synthesis with degradation and leaving systematic blind spots in how chromatin states and post-transcriptional turnover jointly control gene expression. Existing time-resolved single-cell methods rely on labor-intensive biochemical enrichment with separate sequencing of newly synthesized (new) and pre-existing (old) RNA libraries, custom plate or microfluidic platforms, or harsh chemical recoding conditions that compromise RNA recovery and chromatin integrity, limiting broad adoptio",
+   "date": "2026-12-09",
+   "authors": "Gao, W.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2612.13125",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2612.13125v1",
+   "title": "Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria",
+   "abstract": "Progress in genomic language modeling depends on pretraining resources that are both diverse and comprehensive, as well as benchmarks that evaluate models across biological scales from genes to whole genomes. This need is especially acute in bacteria, which are extremely abundant, diverse, and central to human health, ecology, and biotechnology. Yet resources for large-scale pretraining and evaluation in bacterial genomics remain limited, with existing frameworks focusing largely on eukaryotic settings. Here, we introduce \\textbf{BacCorpus}, a genome-level resource for training genomic LMs com",
+   "date": "2026-12-08",
+   "authors": "Maciej Wiatrak",
+   "category": "q-bio.GN",
+   "version": null,
+   "matched_terms": [
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.04.771483",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.04.771483",
+   "url": "https://doi.org/10.64898/2026.12.04.771483",
+   "title": "High-resolution prediction and in silico mutagenesis of 3D genome structure in unseen cell types",
+   "abstract": "Cell types share nearly identical genomes, yet establish distinct gene expression programs partly through cell-type-specific enhancer-promoter (E-P) loops. Ultra-high-resolution 3D genome mapping requires deep sequencing of millions of cells, leaving rare developmental and disease states experimentally inaccessible. Predicting how DNA sequence changes reshape these interactions is an even greater challenge. Here we show that XChroma, trained only on mouse embryonic stem cell Micro-C, accurately predicts 1-kb-resolution 3D contact maps in unseen human cell types and across mouse differentiation",
+   "date": "2026-12-08",
+   "authors": "Yan, X.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "from dna sequence alone"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.10.19.760276",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.10.19.760276",
+   "url": "https://doi.org/10.64898/2026.10.19.760276",
+   "title": "A genomic foundation model for interpreting human genetic diversity",
+   "abstract": "Interpreting human genomes requires models that recognize shared biological functions while accounting for variation underlying traits, disease susceptibility and adaptation. Here we present hEVO, a genomic foundation model trained on 4.784 billion distinct haplotype sequences reconstructed from whole genome sequencing (WGS) data for 63,809 individuals selected from 550,237 samples across eight cohorts. Pretraining integrates local sequence context with naturally occurring allelic differences without functional or clinical labels. Against representatives of the Evo 2, AlphaGenome, GPN-Star and",
+   "date": "2026-12-08",
+   "authors": "Xu, Q.",
+   "category": "genomics",
+   "version": "2",
+   "matched_terms": [
+    "genomic foundation model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "hEVO",
+   "first_seen": "2026-11-05",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.04.770559",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.04.770559",
+   "url": "https://doi.org/10.64898/2026.12.04.770559",
+   "title": "EpiFold predicts chromatin organization across genomic scales and biological settings",
+   "abstract": "Recent advances in deep learning have made it possible to predict three-dimensional (3D) genome organization from DNA sequence. However, it remains unclear how accurately DNA sequence alone can predict contacts associated with active or repressive histone modifications and how much matched epigenomic data improve these predictions. Here we present EpiFold, a deep learning framework that predicts cis and trans chromatin contact maps from DNA sequence alone or together with genomic and epigenomic profiles. EpiFold outperforms existing models in predicting Hi-C and Micro-C maps across multiple ce",
+   "date": "2026-12-07",
+   "authors": "Yu, S.",
+   "category": "bioinformatics",
+   "version": "1",
+   "matched_terms": [
+    "from dna sequence alone"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "EpiFold",
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "arxiv:2612.08990",
+   "source": "arxiv",
+   "doi": null,
+   "url": "https://arxiv.org/abs/2612.08990v1",
+   "title": "NucEngram: Conditional n-gram Memory for DNA Language Models",
+   "abstract": "Genomic language models add capacity by adding dense computation at every nucleotide, yet much of what they must learn, such as transcription-factor motifs, splice signals and CpG-associated patterns, consists of short sequences that recur throughout the genome and can be looked up rather than recomputed. We introduce NucEngram, to our knowledge the first bidirectional DNA encoder with conditional n-gram memory: overlapping n-grams are mapped by frozen hashes to learned lookup tables, and the retrieved rows are gated into shallow layers. We test it systematically against no-memory backbones pr",
+   "date": "2026-12-05",
+   "authors": "Ke Ding",
+   "category": "q-bio.GN",
+   "version": null,
+   "matched_terms": [
+    "dna language model",
+    "genomic language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": "NucEngram",
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
    "key": "arxiv:2612.07703",
    "source": "arxiv",
    "doi": null,
@@ -56,6 +377,51 @@
    "matches_tracked_model": [],
    "guessed_name": null,
    "first_seen": "2026-12-07",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.03.771044",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.03.771044",
+   "url": "https://doi.org/10.64898/2026.12.03.771044",
+   "title": "AlphaGenome 2 predicts the direction, but rarely the presence, of allelic regulatory effects at neurodegenerative risk loci: a pre-specified evaluation",
+   "abstract": "Sequence-to-function models are used to nominate causal variants at genome-wide association study (GWAS) loci, but their performance at neurodegenerative risk loci has not been tested against pre-specified criteria. From fine-mapped credible sets for Parkinson's disease, Alzheimer's disease and related dementias, and dementia with Lewy bodies, we evaluated AlphaGenome 2 in five stages, each with a plan frozen before querying the model. Credible-set variants were not predicted to be more disruptive than genome-wide matched null variants in cortical cell types (minimum q = 0.38), although the po",
+   "date": "2026-12-04",
+   "authors": "Guix, F. X.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "sequence to function"
+   ],
+   "matches_tracked_model": [
+    "alphagenome",
+    "alphagenome2"
+   ],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
+   "status": "new",
+   "schema": 1
+  },
+  {
+   "key": "10.64898/2026.12.02.770952",
+   "source": "biorxiv",
+   "doi": "10.64898/2026.12.02.770952",
+   "url": "https://doi.org/10.64898/2026.12.02.770952",
+   "title": "Advancing gene regulatory network inference with a lightweight genomic foundation model",
+   "abstract": "Genomic foundation models offer a powerful approach for predicting regulatory function from DNA sequence, but their comparative performance and practical utility remain difficult to assess because existing evaluations lack standardized datasets, interfaces and protocols. Here we develop RegBench, a unified framework for benchmarking and deploying genomic foundation models across diverse regulatory genomics tasks. Using RegBench, we systematically compare sequence-to-function (S2F) models with DNA language models (DLMs) and find that S2F models generally achieve higher performance, with AlphaGe",
+   "date": "2026-12-03",
+   "authors": "Li, B.",
+   "category": "genomics",
+   "version": "1",
+   "matched_terms": [
+    "genomic foundation model",
+    "sequence to function",
+    "dna language model"
+   ],
+   "matches_tracked_model": [],
+   "guessed_name": null,
+   "first_seen": "2026-12-14",
    "status": "new",
    "schema": 1
   },
@@ -118,26 +484,6 @@
     "get"
    ],
    "guessed_name": null,
-   "first_seen": "2026-12-07",
-   "status": "new",
-   "schema": 1
-  },
-  {
-   "key": "10.64898/2026.11.30.769980",
-   "source": "biorxiv",
-   "doi": "10.64898/2026.11.30.769980",
-   "url": "https://doi.org/10.64898/2026.11.30.769980",
-   "title": "CreatiPhage-1.6: Scaling an autoregressive DNA language model for bacteriophages",
-   "abstract": "We present CreatiPhage 1.6, a 299.06M parameter autoregressive DNA language model for bacteriophages pretrained exclusively on 918,726 viral records spanning 39.90 billion bases. Built on the stabilized training recipe of CreatiPhage 1.5, CreatiPhage 1.6 expands the backbone to 16 layers and hidden width 1,024 over 43,562 training steps. On 7,500 held out phage genomes, CreatiPhage 1.6 lowers test perplexity to 2.7939, improving over CreatiPhage 1.5 at 2.9753, CreatiPhage 1 at 3.3550, megaDNA at 3.5491, and the 7B parameter Evo 1 model at 2.9628, and approaching Evo 2 7B at 2.7412 with 4% of i",
-   "date": "2026-12-02",
-   "authors": "Ding, H.",
-   "category": "bioinformatics",
-   "version": "1",
-   "matched_terms": [
-    "dna language model"
-   ],
-   "matches_tracked_model": [],
-   "guessed_name": "CreatiPhage-1.6",
    "first_seen": "2026-12-07",
    "status": "new",
    "schema": 1
@@ -1642,26 +1988,6 @@
    "schema": 1
   },
   {
-   "key": "10.64898/2026.10.19.760276",
-   "source": "biorxiv",
-   "doi": "10.64898/2026.10.19.760276",
-   "url": "https://doi.org/10.64898/2026.10.19.760276",
-   "title": "A genomic foundation model for interpreting human genetic diversity",
-   "abstract": "Interpreting human genomes requires models that recognize shared biological functions while accounting for variation underlying traits, disease susceptibility and adaptation. Here we present hEVO, a genomic foundation model trained on 4.784 billion distinct haplotype sequences reconstructed from whole genome sequencing (WGS) data for 63,809 individuals selected from 550,237 samples across eight cohorts. Pretraining integrates shared sequence features and naturally occurring allelic differences without clinical or functional labels. Against representatives of the Evo 2, NT, GPN and other genomi",
-   "date": "2026-10-21",
-   "authors": "Xu, Q.",
-   "category": "genomics",
-   "version": "1",
-   "matched_terms": [
-    "genomic foundation model"
-   ],
-   "matches_tracked_model": [],
-   "guessed_name": "hEVO",
-   "first_seen": "2026-11-05",
-   "status": "new",
-   "schema": 1
-  },
-  {
    "key": "10.64898/2026.07.07.736993",
    "source": "biorxiv",
    "doi": "10.64898/2026.07.07.736993",
@@ -2173,9 +2499,9 @@
    "schema": 1
   }
  ],
- "updated": "2026-12-07",
+ "updated": "2026-12-14",
  "counts": {
-  "new": 104,
+  "new": 120,
   "added": 2
  }
 }
